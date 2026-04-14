@@ -44,4 +44,6 @@ Cookies >> piece of data stored on the client-side while browsing, they are for 
   type of cookies:
   * session >> deleted after closing the browser
   * persistant >> stored for a specified duration
+
+## Day 2 of my progression
     
